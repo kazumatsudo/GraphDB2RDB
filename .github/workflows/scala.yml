@@ -52,6 +52,6 @@ jobs:
     # formatter
     - name: Run sbt format
       run: sbt scalafmtAll
-    - uses: stefanzweifel/git-auto-commit-action@v5
+    - uses: stefanzweifel/git-auto-commit-action@v7
       with:
         commit_message: Apply scalafmt Change
